@@ -1,0 +1,95 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 30,
+  "horizon": 3,
+  "device": "cpu",
+  "action_metrics": {
+    "loss": 0.27817686306366807,
+    "accuracy": 0.908758382442593,
+    "action_recall": {
+      "left": 0.8443238735198975,
+      "right": 0.8332108855247498,
+      "forward": 0.9373806118965149,
+      "pickup": 0.9967249035835266,
+      "drop": 1.0
+    }
+  },
+  "forecast_metrics": {
+    "loss": 0.8170011043548584,
+    "action_loss": 0.4142720103263855,
+    "state_loss": 0.4027290940284729,
+    "by_horizon": [
+      {
+        "step": 1,
+        "examples": 9842,
+        "action_accuracy": 0.908758382442593,
+        "position_accuracy": 0.782666124771388,
+        "heading_accuracy": 0.8583621215200162,
+        "carrying_accuracy": 0.9891282259703312,
+        "scene_exact_accuracy": 0.5948994106888844,
+        "tile_accuracy": 0.9976755180836814,
+        "changed_tiles": 1374,
+        "changed_tile_accuracy": 0.4636098981077147
+      },
+      {
+        "step": 2,
+        "examples": 8468,
+        "action_accuracy": 0.863013698630137,
+        "position_accuracy": 0.5938828530940009,
+        "heading_accuracy": 0.8473075106282475,
+        "carrying_accuracy": 0.9774444969296174,
+        "scene_exact_accuracy": 0.41981577704298534,
+        "tile_accuracy": 0.9972115912968872,
+        "changed_tiles": 1832,
+        "changed_tile_accuracy": 0.527292576419214
+      },
+      {
+        "step": 3,
+        "examples": 7162,
+        "action_accuracy": 0.7936330633901145,
+        "position_accuracy": 0.45699525272270314,
+        "heading_accuracy": 0.8363585590617146,
+        "carrying_accuracy": 0.9549008656799777,
+        "scene_exact_accuracy": 0.290002792516057,
+        "tile_accuracy": 0.9962870934467057,
+        "changed_tiles": 2185,
+        "changed_tile_accuracy": 0.5395881006864989
+      }
+    ]
+  },
+  "rollout": {
+    "episodes": 1374,
+    "successes": 1119,
+    "success_rate": 0.8144104803493449,
+    "timeouts": 233,
+    "task_failures": 22,
+    "by_task": {
+      "Go to": {
+        "episodes": 458,
+        "successes": 401,
+        "success_rate": 0.8755458515283843,
+        "timeouts": 57,
+        "task_failures": 0
+      },
+      "Pick up": {
+        "episodes": 458,
+        "successes": 392,
+        "success_rate": 0.8558951965065502,
+        "timeouts": 62,
+        "task_failures": 4
+      },
+      "Move": {
+        "episodes": 458,
+        "successes": 326,
+        "success_rate": 0.7117903930131004,
+        "timeouts": 114,
+        "task_failures": 18
+      }
+    }
+  },
+  "same_layout_pickup": {
+    "pairs": 458,
+    "both_succeeded": 335,
+    "both_success_rate": 0.7314410480349345
+  }
+}

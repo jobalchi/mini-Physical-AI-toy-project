@@ -1,0 +1,17 @@
+{
+  "train": {
+    "observations": 6007,
+    "candidate_transitions": 30035,
+    "local_input_combinations": 30
+  },
+  "val": {
+    "observations": 734,
+    "candidate_transitions": 3670,
+    "local_input_combinations": 30
+  },
+  "test": {
+    "observations": 771,
+    "candidate_transitions": 3855,
+    "local_input_combinations": 30
+  }
+}

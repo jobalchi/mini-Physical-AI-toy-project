@@ -1,0 +1,77 @@
+{
+  "seed": 0,
+  "requested_transitions": 30000,
+  "transitions": 30012,
+  "split_by": "layout_id",
+  "splits": {
+    "train": {
+      "layouts": 1090,
+      "episodes": 3270,
+      "transitions": 23971,
+      "unique_commands": 24,
+      "task_episodes": {
+        "Go to": 1090,
+        "Pick up": 1090,
+        "Move": 1090
+      },
+      "task_transitions": {
+        "Go to": 5213,
+        "Pick up": 6346,
+        "Move": 12412
+      },
+      "actions": {
+        "left": 5592,
+        "forward": 11689,
+        "right": 3420,
+        "pickup": 2180,
+        "drop": 1090
+      }
+    },
+    "val": {
+      "layouts": 136,
+      "episodes": 408,
+      "transitions": 3041,
+      "unique_commands": 24,
+      "task_episodes": {
+        "Go to": 136,
+        "Pick up": 136,
+        "Move": 136
+      },
+      "task_transitions": {
+        "Go to": 707,
+        "Pick up": 835,
+        "Move": 1499
+      },
+      "actions": {
+        "forward": 1472,
+        "right": 418,
+        "pickup": 272,
+        "left": 743,
+        "drop": 136
+      }
+    },
+    "test": {
+      "layouts": 136,
+      "episodes": 408,
+      "transitions": 3000,
+      "unique_commands": 24,
+      "task_episodes": {
+        "Go to": 136,
+        "Pick up": 136,
+        "Move": 136
+      },
+      "task_transitions": {
+        "Go to": 710,
+        "Pick up": 751,
+        "Move": 1539
+      },
+      "actions": {
+        "right": 453,
+        "forward": 1457,
+        "left": 682,
+        "pickup": 272,
+        "drop": 136
+      }
+    }
+  }
+}

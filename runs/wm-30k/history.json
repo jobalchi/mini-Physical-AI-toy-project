@@ -1,0 +1,1752 @@
+[
+  {
+    "epoch": 1,
+    "train_perception_loss": 4.671981334686279,
+    "train_dynamics_loss": 2.7983832359313965,
+    "val_perception_loss": 4.566739082336426,
+    "val_dynamics_loss": 2.6658120155334473
+  },
+  {
+    "epoch": 2,
+    "train_perception_loss": 4.566739082336426,
+    "train_dynamics_loss": 2.6658120155334473,
+    "val_perception_loss": 4.447525978088379,
+    "val_dynamics_loss": 2.5252530574798584
+  },
+  {
+    "epoch": 3,
+    "train_perception_loss": 4.447525978088379,
+    "train_dynamics_loss": 2.5252530574798584,
+    "val_perception_loss": 4.248932838439941,
+    "val_dynamics_loss": 2.371737241744995
+  },
+  {
+    "epoch": 4,
+    "train_perception_loss": 4.248932838439941,
+    "train_dynamics_loss": 2.371737241744995,
+    "val_perception_loss": 3.944045305252075,
+    "val_dynamics_loss": 2.203874111175537
+  },
+  {
+    "epoch": 5,
+    "train_perception_loss": 3.944045305252075,
+    "train_dynamics_loss": 2.203874111175537,
+    "val_perception_loss": 3.646477460861206,
+    "val_dynamics_loss": 2.0258960723876953
+  },
+  {
+    "epoch": 6,
+    "train_perception_loss": 3.646477460861206,
+    "train_dynamics_loss": 2.0258960723876953,
+    "val_perception_loss": 3.704822063446045,
+    "val_dynamics_loss": 1.8474581241607666
+  },
+  {
+    "epoch": 7,
+    "train_perception_loss": 3.704822063446045,
+    "train_dynamics_loss": 1.8474581241607666,
+    "val_perception_loss": 3.614349365234375,
+    "val_dynamics_loss": 1.6847047805786133
+  },
+  {
+    "epoch": 8,
+    "train_perception_loss": 3.614349365234375,
+    "train_dynamics_loss": 1.6847047805786133,
+    "val_perception_loss": 3.3833212852478027,
+    "val_dynamics_loss": 1.5552537441253662
+  },
+  {
+    "epoch": 9,
+    "train_perception_loss": 3.3833212852478027,
+    "train_dynamics_loss": 1.5552537441253662,
+    "val_perception_loss": 3.256573438644409,
+    "val_dynamics_loss": 1.470978021621704
+  },
+  {
+    "epoch": 10,
+    "train_perception_loss": 3.256573438644409,
+    "train_dynamics_loss": 1.470978021621704,
+    "val_perception_loss": 3.192899703979492,
+    "val_dynamics_loss": 1.4294034242630005
+  },
+  {
+    "epoch": 11,
+    "train_perception_loss": 3.192899703979492,
+    "train_dynamics_loss": 1.4294034242630005,
+    "val_perception_loss": 3.0962038040161133,
+    "val_dynamics_loss": 1.4131178855895996
+  },
+  {
+    "epoch": 12,
+    "train_perception_loss": 3.0962038040161133,
+    "train_dynamics_loss": 1.4131178855895996,
+    "val_perception_loss": 2.9402883052825928,
+    "val_dynamics_loss": 1.4022685289382935
+  },
+  {
+    "epoch": 13,
+    "train_perception_loss": 2.9402883052825928,
+    "train_dynamics_loss": 1.4022685289382935,
+    "val_perception_loss": 2.7444872856140137,
+    "val_dynamics_loss": 1.383241891860962
+  },
+  {
+    "epoch": 14,
+    "train_perception_loss": 2.7444872856140137,
+    "train_dynamics_loss": 1.383241891860962,
+    "val_perception_loss": 2.5562708377838135,
+    "val_dynamics_loss": 1.3530020713806152
+  },
+  {
+    "epoch": 15,
+    "train_perception_loss": 2.5562708377838135,
+    "train_dynamics_loss": 1.3530020713806152,
+    "val_perception_loss": 2.3940203189849854,
+    "val_dynamics_loss": 1.315132975578308
+  },
+  {
+    "epoch": 16,
+    "train_perception_loss": 2.3940203189849854,
+    "train_dynamics_loss": 1.315132975578308,
+    "val_perception_loss": 2.2380177974700928,
+    "val_dynamics_loss": 1.2748141288757324
+  },
+  {
+    "epoch": 17,
+    "train_perception_loss": 2.2380177974700928,
+    "train_dynamics_loss": 1.2748141288757324,
+    "val_perception_loss": 2.0863404273986816,
+    "val_dynamics_loss": 1.236883521080017
+  },
+  {
+    "epoch": 18,
+    "train_perception_loss": 2.0863404273986816,
+    "train_dynamics_loss": 1.236883521080017,
+    "val_perception_loss": 1.9503235816955566,
+    "val_dynamics_loss": 1.2000232934951782
+  },
+  {
+    "epoch": 19,
+    "train_perception_loss": 1.9503235816955566,
+    "train_dynamics_loss": 1.2000232934951782,
+    "val_perception_loss": 1.8241819143295288,
+    "val_dynamics_loss": 1.1617317199707031
+  },
+  {
+    "epoch": 20,
+    "train_perception_loss": 1.8241819143295288,
+    "train_dynamics_loss": 1.1617317199707031,
+    "val_perception_loss": 1.7059823274612427,
+    "val_dynamics_loss": 1.1178770065307617
+  },
+  {
+    "epoch": 21,
+    "train_perception_loss": 1.7059823274612427,
+    "train_dynamics_loss": 1.1178770065307617,
+    "val_perception_loss": 1.5875349044799805,
+    "val_dynamics_loss": 1.0665090084075928
+  },
+  {
+    "epoch": 22,
+    "train_perception_loss": 1.5875349044799805,
+    "train_dynamics_loss": 1.0665090084075928,
+    "val_perception_loss": 1.4700524806976318,
+    "val_dynamics_loss": 1.009144902229309
+  },
+  {
+    "epoch": 23,
+    "train_perception_loss": 1.4700524806976318,
+    "train_dynamics_loss": 1.009144902229309,
+    "val_perception_loss": 1.3642586469650269,
+    "val_dynamics_loss": 0.9484009742736816
+  },
+  {
+    "epoch": 24,
+    "train_perception_loss": 1.3642586469650269,
+    "train_dynamics_loss": 0.9484009742736816,
+    "val_perception_loss": 1.2428923845291138,
+    "val_dynamics_loss": 0.8875471949577332
+  },
+  {
+    "epoch": 25,
+    "train_perception_loss": 1.2428923845291138,
+    "train_dynamics_loss": 0.8875471949577332,
+    "val_perception_loss": 1.1082525253295898,
+    "val_dynamics_loss": 0.8285253643989563
+  },
+  {
+    "epoch": 26,
+    "train_perception_loss": 1.1082525253295898,
+    "train_dynamics_loss": 0.8285253643989563,
+    "val_perception_loss": 0.9919226765632629,
+    "val_dynamics_loss": 0.7733080387115479
+  },
+  {
+    "epoch": 27,
+    "train_perception_loss": 0.9919226765632629,
+    "train_dynamics_loss": 0.7733080387115479,
+    "val_perception_loss": 0.8735315203666687,
+    "val_dynamics_loss": 0.7212986350059509
+  },
+  {
+    "epoch": 28,
+    "train_perception_loss": 0.8735315203666687,
+    "train_dynamics_loss": 0.7212986350059509,
+    "val_perception_loss": 0.7589935660362244,
+    "val_dynamics_loss": 0.6721466183662415
+  },
+  {
+    "epoch": 29,
+    "train_perception_loss": 0.7589935660362244,
+    "train_dynamics_loss": 0.6721466183662415,
+    "val_perception_loss": 0.6717458963394165,
+    "val_dynamics_loss": 0.6243767142295837
+  },
+  {
+    "epoch": 30,
+    "train_perception_loss": 0.6717458963394165,
+    "train_dynamics_loss": 0.6243767142295837,
+    "val_perception_loss": 0.5834386348724365,
+    "val_dynamics_loss": 0.5775354504585266
+  },
+  {
+    "epoch": 31,
+    "train_perception_loss": 0.5834386348724365,
+    "train_dynamics_loss": 0.5775354504585266,
+    "val_perception_loss": 0.4906742572784424,
+    "val_dynamics_loss": 0.532310962677002
+  },
+  {
+    "epoch": 32,
+    "train_perception_loss": 0.4906742572784424,
+    "train_dynamics_loss": 0.532310962677002,
+    "val_perception_loss": 0.4015407860279083,
+    "val_dynamics_loss": 0.4888964295387268
+  },
+  {
+    "epoch": 33,
+    "train_perception_loss": 0.4015407860279083,
+    "train_dynamics_loss": 0.4888964295387268,
+    "val_perception_loss": 0.32790637016296387,
+    "val_dynamics_loss": 0.4481773376464844
+  },
+  {
+    "epoch": 34,
+    "train_perception_loss": 0.32790637016296387,
+    "train_dynamics_loss": 0.4481773376464844,
+    "val_perception_loss": 0.2776048183441162,
+    "val_dynamics_loss": 0.4103844463825226
+  },
+  {
+    "epoch": 35,
+    "train_perception_loss": 0.2776048183441162,
+    "train_dynamics_loss": 0.4103844463825226,
+    "val_perception_loss": 0.2332596778869629,
+    "val_dynamics_loss": 0.3760780096054077
+  },
+  {
+    "epoch": 36,
+    "train_perception_loss": 0.2332596778869629,
+    "train_dynamics_loss": 0.3760780096054077,
+    "val_perception_loss": 0.19786980748176575,
+    "val_dynamics_loss": 0.3455708622932434
+  },
+  {
+    "epoch": 37,
+    "train_perception_loss": 0.19786980748176575,
+    "train_dynamics_loss": 0.3455708622932434,
+    "val_perception_loss": 0.16636773943901062,
+    "val_dynamics_loss": 0.3182934522628784
+  },
+  {
+    "epoch": 38,
+    "train_perception_loss": 0.16636773943901062,
+    "train_dynamics_loss": 0.3182934522628784,
+    "val_perception_loss": 0.13324759900569916,
+    "val_dynamics_loss": 0.2943945527076721
+  },
+  {
+    "epoch": 39,
+    "train_perception_loss": 0.13324759900569916,
+    "train_dynamics_loss": 0.2943945527076721,
+    "val_perception_loss": 0.10656721144914627,
+    "val_dynamics_loss": 0.2726011872291565
+  },
+  {
+    "epoch": 40,
+    "train_perception_loss": 0.10656721144914627,
+    "train_dynamics_loss": 0.2726011872291565,
+    "val_perception_loss": 0.0814548134803772,
+    "val_dynamics_loss": 0.2523995041847229
+  },
+  {
+    "epoch": 41,
+    "train_perception_loss": 0.0814548134803772,
+    "train_dynamics_loss": 0.2523995041847229,
+    "val_perception_loss": 0.06323234736919403,
+    "val_dynamics_loss": 0.23366744816303253
+  },
+  {
+    "epoch": 42,
+    "train_perception_loss": 0.06323234736919403,
+    "train_dynamics_loss": 0.23366744816303253,
+    "val_perception_loss": 0.04739396646618843,
+    "val_dynamics_loss": 0.2164231240749359
+  },
+  {
+    "epoch": 43,
+    "train_perception_loss": 0.04739396646618843,
+    "train_dynamics_loss": 0.2164231240749359,
+    "val_perception_loss": 0.03496117517352104,
+    "val_dynamics_loss": 0.2005850225687027
+  },
+  {
+    "epoch": 44,
+    "train_perception_loss": 0.03496117517352104,
+    "train_dynamics_loss": 0.2005850225687027,
+    "val_perception_loss": 0.027250949293375015,
+    "val_dynamics_loss": 0.18585331737995148
+  },
+  {
+    "epoch": 45,
+    "train_perception_loss": 0.027250949293375015,
+    "train_dynamics_loss": 0.18585331737995148,
+    "val_perception_loss": 0.021179569885134697,
+    "val_dynamics_loss": 0.17231257259845734
+  },
+  {
+    "epoch": 46,
+    "train_perception_loss": 0.021179569885134697,
+    "train_dynamics_loss": 0.17231257259845734,
+    "val_perception_loss": 0.01635853759944439,
+    "val_dynamics_loss": 0.15982475876808167
+  },
+  {
+    "epoch": 47,
+    "train_perception_loss": 0.01635853759944439,
+    "train_dynamics_loss": 0.15982475876808167,
+    "val_perception_loss": 0.013054722920060158,
+    "val_dynamics_loss": 0.1479639708995819
+  },
+  {
+    "epoch": 48,
+    "train_perception_loss": 0.013054722920060158,
+    "train_dynamics_loss": 0.1479639708995819,
+    "val_perception_loss": 0.010413006879389286,
+    "val_dynamics_loss": 0.136431485414505
+  },
+  {
+    "epoch": 49,
+    "train_perception_loss": 0.010413006879389286,
+    "train_dynamics_loss": 0.136431485414505,
+    "val_perception_loss": 0.008214164525270462,
+    "val_dynamics_loss": 0.12515690922737122
+  },
+  {
+    "epoch": 50,
+    "train_perception_loss": 0.008214164525270462,
+    "train_dynamics_loss": 0.12515690922737122,
+    "val_perception_loss": 0.006541226524859667,
+    "val_dynamics_loss": 0.11499998718500137
+  },
+  {
+    "epoch": 51,
+    "train_perception_loss": 0.006541226524859667,
+    "train_dynamics_loss": 0.11499998718500137,
+    "val_perception_loss": 0.005311575718224049,
+    "val_dynamics_loss": 0.10603997111320496
+  },
+  {
+    "epoch": 52,
+    "train_perception_loss": 0.005311575718224049,
+    "train_dynamics_loss": 0.10603997111320496,
+    "val_perception_loss": 0.0043583461083471775,
+    "val_dynamics_loss": 0.09781116247177124
+  },
+  {
+    "epoch": 53,
+    "train_perception_loss": 0.0043583461083471775,
+    "train_dynamics_loss": 0.09781116247177124,
+    "val_perception_loss": 0.003566335653886199,
+    "val_dynamics_loss": 0.09023430943489075
+  },
+  {
+    "epoch": 54,
+    "train_perception_loss": 0.003566335653886199,
+    "train_dynamics_loss": 0.09023430943489075,
+    "val_perception_loss": 0.002906629117205739,
+    "val_dynamics_loss": 0.083062544465065
+  },
+  {
+    "epoch": 55,
+    "train_perception_loss": 0.002906629117205739,
+    "train_dynamics_loss": 0.083062544465065,
+    "val_perception_loss": 0.002378724981099367,
+    "val_dynamics_loss": 0.07642354816198349
+  },
+  {
+    "epoch": 56,
+    "train_perception_loss": 0.002378724981099367,
+    "train_dynamics_loss": 0.07642354816198349,
+    "val_perception_loss": 0.0019863855559378862,
+    "val_dynamics_loss": 0.07022374123334885
+  },
+  {
+    "epoch": 57,
+    "train_perception_loss": 0.0019863855559378862,
+    "train_dynamics_loss": 0.07022374123334885,
+    "val_perception_loss": 0.0016898998292163014,
+    "val_dynamics_loss": 0.06454304605722427
+  },
+  {
+    "epoch": 58,
+    "train_perception_loss": 0.0016898998292163014,
+    "train_dynamics_loss": 0.06454304605722427,
+    "val_perception_loss": 0.0014593122759833932,
+    "val_dynamics_loss": 0.05956370756030083
+  },
+  {
+    "epoch": 59,
+    "train_perception_loss": 0.0014593122759833932,
+    "train_dynamics_loss": 0.05956370756030083,
+    "val_perception_loss": 0.0012715118937194347,
+    "val_dynamics_loss": 0.054988615214824677
+  },
+  {
+    "epoch": 60,
+    "train_perception_loss": 0.0012715118937194347,
+    "train_dynamics_loss": 0.054988615214824677,
+    "val_perception_loss": 0.0011129495687782764,
+    "val_dynamics_loss": 0.05071490630507469
+  },
+  {
+    "epoch": 61,
+    "train_perception_loss": 0.0011129495687782764,
+    "train_dynamics_loss": 0.05071490630507469,
+    "val_perception_loss": 0.0009773113997653127,
+    "val_dynamics_loss": 0.04678157716989517
+  },
+  {
+    "epoch": 62,
+    "train_perception_loss": 0.0009773113997653127,
+    "train_dynamics_loss": 0.04678157716989517,
+    "val_perception_loss": 0.0008612183737568557,
+    "val_dynamics_loss": 0.04309529811143875
+  },
+  {
+    "epoch": 63,
+    "train_perception_loss": 0.0008612183737568557,
+    "train_dynamics_loss": 0.04309529811143875,
+    "val_perception_loss": 0.0007623080164194107,
+    "val_dynamics_loss": 0.039678461849689484
+  },
+  {
+    "epoch": 64,
+    "train_perception_loss": 0.0007623080164194107,
+    "train_dynamics_loss": 0.039678461849689484,
+    "val_perception_loss": 0.0006786888698115945,
+    "val_dynamics_loss": 0.03646509721875191
+  },
+  {
+    "epoch": 65,
+    "train_perception_loss": 0.0006786888698115945,
+    "train_dynamics_loss": 0.03646509721875191,
+    "val_perception_loss": 0.0006086767534725368,
+    "val_dynamics_loss": 0.03362547978758812
+  },
+  {
+    "epoch": 66,
+    "train_perception_loss": 0.0006086767534725368,
+    "train_dynamics_loss": 0.03362547978758812,
+    "val_perception_loss": 0.0005505342269316316,
+    "val_dynamics_loss": 0.0311305969953537
+  },
+  {
+    "epoch": 67,
+    "train_perception_loss": 0.0005505342269316316,
+    "train_dynamics_loss": 0.0311305969953537,
+    "val_perception_loss": 0.0005026602302677929,
+    "val_dynamics_loss": 0.028840236365795135
+  },
+  {
+    "epoch": 68,
+    "train_perception_loss": 0.0005026602302677929,
+    "train_dynamics_loss": 0.028840236365795135,
+    "val_perception_loss": 0.0004635279474314302,
+    "val_dynamics_loss": 0.02670017071068287
+  },
+  {
+    "epoch": 69,
+    "train_perception_loss": 0.0004635279474314302,
+    "train_dynamics_loss": 0.02670017071068287,
+    "val_perception_loss": 0.000431503081927076,
+    "val_dynamics_loss": 0.024798696860671043
+  },
+  {
+    "epoch": 70,
+    "train_perception_loss": 0.000431503081927076,
+    "train_dynamics_loss": 0.024798696860671043,
+    "val_perception_loss": 0.0004050075658597052,
+    "val_dynamics_loss": 0.02307249791920185
+  },
+  {
+    "epoch": 71,
+    "train_perception_loss": 0.0004050075658597052,
+    "train_dynamics_loss": 0.02307249791920185,
+    "val_perception_loss": 0.00038256915286183357,
+    "val_dynamics_loss": 0.02144993096590042
+  },
+  {
+    "epoch": 72,
+    "train_perception_loss": 0.00038256915286183357,
+    "train_dynamics_loss": 0.02144993096590042,
+    "val_perception_loss": 0.00036299743806011975,
+    "val_dynamics_loss": 0.01993377134203911
+  },
+  {
+    "epoch": 73,
+    "train_perception_loss": 0.00036299743806011975,
+    "train_dynamics_loss": 0.01993377134203911,
+    "val_perception_loss": 0.00034544614027254283,
+    "val_dynamics_loss": 0.018575122579932213
+  },
+  {
+    "epoch": 74,
+    "train_perception_loss": 0.00034544614027254283,
+    "train_dynamics_loss": 0.018575122579932213,
+    "val_perception_loss": 0.00032941356766968966,
+    "val_dynamics_loss": 0.017309559509158134
+  },
+  {
+    "epoch": 75,
+    "train_perception_loss": 0.00032941356766968966,
+    "train_dynamics_loss": 0.017309559509158134,
+    "val_perception_loss": 0.00031454797135666013,
+    "val_dynamics_loss": 0.016176853328943253
+  },
+  {
+    "epoch": 76,
+    "train_perception_loss": 0.00031454797135666013,
+    "train_dynamics_loss": 0.016176853328943253,
+    "val_perception_loss": 0.00030089906067587435,
+    "val_dynamics_loss": 0.015133252367377281
+  },
+  {
+    "epoch": 77,
+    "train_perception_loss": 0.00030089906067587435,
+    "train_dynamics_loss": 0.015133252367377281,
+    "val_perception_loss": 0.0002885103749576956,
+    "val_dynamics_loss": 0.014169006608426571
+  },
+  {
+    "epoch": 78,
+    "train_perception_loss": 0.0002885103749576956,
+    "train_dynamics_loss": 0.014169006608426571,
+    "val_perception_loss": 0.0002773753076326102,
+    "val_dynamics_loss": 0.013319774530827999
+  },
+  {
+    "epoch": 79,
+    "train_perception_loss": 0.0002773753076326102,
+    "train_dynamics_loss": 0.013319774530827999,
+    "val_perception_loss": 0.00026757526211440563,
+    "val_dynamics_loss": 0.012530097737908363
+  },
+  {
+    "epoch": 80,
+    "train_perception_loss": 0.00026757526211440563,
+    "train_dynamics_loss": 0.012530097737908363,
+    "val_perception_loss": 0.0002588219940662384,
+    "val_dynamics_loss": 0.011851472780108452
+  },
+  {
+    "epoch": 81,
+    "train_perception_loss": 0.0002588219940662384,
+    "train_dynamics_loss": 0.011851472780108452,
+    "val_perception_loss": 0.0002509524638298899,
+    "val_dynamics_loss": 0.011226207949221134
+  },
+  {
+    "epoch": 82,
+    "train_perception_loss": 0.0002509524638298899,
+    "train_dynamics_loss": 0.011226207949221134,
+    "val_perception_loss": 0.00024389159807469696,
+    "val_dynamics_loss": 0.010638264939188957
+  },
+  {
+    "epoch": 83,
+    "train_perception_loss": 0.00024389159807469696,
+    "train_dynamics_loss": 0.010638264939188957,
+    "val_perception_loss": 0.00023747638624627143,
+    "val_dynamics_loss": 0.010083217173814774
+  },
+  {
+    "epoch": 84,
+    "train_perception_loss": 0.00023747638624627143,
+    "train_dynamics_loss": 0.010083217173814774,
+    "val_perception_loss": 0.0002316504978807643,
+    "val_dynamics_loss": 0.009566626511514187
+  },
+  {
+    "epoch": 85,
+    "train_perception_loss": 0.0002316504978807643,
+    "train_dynamics_loss": 0.009566626511514187,
+    "val_perception_loss": 0.00022627596626989543,
+    "val_dynamics_loss": 0.009087027050554752
+  },
+  {
+    "epoch": 86,
+    "train_perception_loss": 0.00022627596626989543,
+    "train_dynamics_loss": 0.009087027050554752,
+    "val_perception_loss": 0.00022132779122330248,
+    "val_dynamics_loss": 0.008647307753562927
+  },
+  {
+    "epoch": 87,
+    "train_perception_loss": 0.00022132779122330248,
+    "train_dynamics_loss": 0.008647307753562927,
+    "val_perception_loss": 0.0002167432539863512,
+    "val_dynamics_loss": 0.008237197995185852
+  },
+  {
+    "epoch": 88,
+    "train_perception_loss": 0.0002167432539863512,
+    "train_dynamics_loss": 0.008237197995185852,
+    "val_perception_loss": 0.00021253491286188364,
+    "val_dynamics_loss": 0.007862252183258533
+  },
+  {
+    "epoch": 89,
+    "train_perception_loss": 0.00021253491286188364,
+    "train_dynamics_loss": 0.007862252183258533,
+    "val_perception_loss": 0.00020868398132734,
+    "val_dynamics_loss": 0.007517134305089712
+  },
+  {
+    "epoch": 90,
+    "train_perception_loss": 0.00020868398132734,
+    "train_dynamics_loss": 0.007517134305089712,
+    "val_perception_loss": 0.00020517165830824524,
+    "val_dynamics_loss": 0.007225692272186279
+  },
+  {
+    "epoch": 91,
+    "train_perception_loss": 0.00020517165830824524,
+    "train_dynamics_loss": 0.007225692272186279,
+    "val_perception_loss": 0.00020198538550175726,
+    "val_dynamics_loss": 0.0069616977125406265
+  },
+  {
+    "epoch": 92,
+    "train_perception_loss": 0.00020198538550175726,
+    "train_dynamics_loss": 0.0069616977125406265,
+    "val_perception_loss": 0.000199081317987293,
+    "val_dynamics_loss": 0.0067204926162958145
+  },
+  {
+    "epoch": 93,
+    "train_perception_loss": 0.000199081317987293,
+    "train_dynamics_loss": 0.0067204926162958145,
+    "val_perception_loss": 0.00019642811093945056,
+    "val_dynamics_loss": 0.006487210746854544
+  },
+  {
+    "epoch": 94,
+    "train_perception_loss": 0.00019642811093945056,
+    "train_dynamics_loss": 0.006487210746854544,
+    "val_perception_loss": 0.00019396303105168045,
+    "val_dynamics_loss": 0.006261962465941906
+  },
+  {
+    "epoch": 95,
+    "train_perception_loss": 0.00019396303105168045,
+    "train_dynamics_loss": 0.006261962465941906,
+    "val_perception_loss": 0.0001916359324241057,
+    "val_dynamics_loss": 0.006044513545930386
+  },
+  {
+    "epoch": 96,
+    "train_perception_loss": 0.0001916359324241057,
+    "train_dynamics_loss": 0.006044513545930386,
+    "val_perception_loss": 0.00018940291192848235,
+    "val_dynamics_loss": 0.0058369990438222885
+  },
+  {
+    "epoch": 97,
+    "train_perception_loss": 0.00018940291192848235,
+    "train_dynamics_loss": 0.0058369990438222885,
+    "val_perception_loss": 0.0001872765424195677,
+    "val_dynamics_loss": 0.005643695592880249
+  },
+  {
+    "epoch": 98,
+    "train_perception_loss": 0.0001872765424195677,
+    "train_dynamics_loss": 0.005643695592880249,
+    "val_perception_loss": 0.0001852191926445812,
+    "val_dynamics_loss": 0.005464853718876839
+  },
+  {
+    "epoch": 99,
+    "train_perception_loss": 0.0001852191926445812,
+    "train_dynamics_loss": 0.005464853718876839,
+    "val_perception_loss": 0.00018322456162422895,
+    "val_dynamics_loss": 0.005303742364048958
+  },
+  {
+    "epoch": 100,
+    "train_perception_loss": 0.00018322456162422895,
+    "train_dynamics_loss": 0.005303742364048958,
+    "val_perception_loss": 0.00018128639203496277,
+    "val_dynamics_loss": 0.005151762627065182
+  },
+  {
+    "epoch": 101,
+    "train_perception_loss": 0.00018128639203496277,
+    "train_dynamics_loss": 0.005151762627065182,
+    "val_perception_loss": 0.00017943605780601501,
+    "val_dynamics_loss": 0.0050145965069532394
+  },
+  {
+    "epoch": 102,
+    "train_perception_loss": 0.00017943605780601501,
+    "train_dynamics_loss": 0.0050145965069532394,
+    "val_perception_loss": 0.00017768607358448207,
+    "val_dynamics_loss": 0.004883089102804661
+  },
+  {
+    "epoch": 103,
+    "train_perception_loss": 0.00017768607358448207,
+    "train_dynamics_loss": 0.004883089102804661,
+    "val_perception_loss": 0.00017598626436665654,
+    "val_dynamics_loss": 0.004755771718919277
+  },
+  {
+    "epoch": 104,
+    "train_perception_loss": 0.00017598626436665654,
+    "train_dynamics_loss": 0.004755771718919277,
+    "val_perception_loss": 0.00017441190721001476,
+    "val_dynamics_loss": 0.004631989635527134
+  },
+  {
+    "epoch": 105,
+    "train_perception_loss": 0.00017441190721001476,
+    "train_dynamics_loss": 0.004631989635527134,
+    "val_perception_loss": 0.0001729128125589341,
+    "val_dynamics_loss": 0.004516639281064272
+  },
+  {
+    "epoch": 106,
+    "train_perception_loss": 0.0001729128125589341,
+    "train_dynamics_loss": 0.004516639281064272,
+    "val_perception_loss": 0.00017152033979073167,
+    "val_dynamics_loss": 0.004408973269164562
+  },
+  {
+    "epoch": 107,
+    "train_perception_loss": 0.00017152033979073167,
+    "train_dynamics_loss": 0.004408973269164562,
+    "val_perception_loss": 0.00017024704720824957,
+    "val_dynamics_loss": 0.00430530309677124
+  },
+  {
+    "epoch": 108,
+    "train_perception_loss": 0.00017024704720824957,
+    "train_dynamics_loss": 0.00430530309677124,
+    "val_perception_loss": 0.00016899882757570595,
+    "val_dynamics_loss": 0.004205808974802494
+  },
+  {
+    "epoch": 109,
+    "train_perception_loss": 0.00016899882757570595,
+    "train_dynamics_loss": 0.004205808974802494,
+    "val_perception_loss": 0.0001678133412497118,
+    "val_dynamics_loss": 0.00411235261708498
+  },
+  {
+    "epoch": 110,
+    "train_perception_loss": 0.0001678133412497118,
+    "train_dynamics_loss": 0.00411235261708498,
+    "val_perception_loss": 0.0001666968164499849,
+    "val_dynamics_loss": 0.00402453076094389
+  },
+  {
+    "epoch": 111,
+    "train_perception_loss": 0.0001666968164499849,
+    "train_dynamics_loss": 0.00402453076094389,
+    "val_perception_loss": 0.00016556774789933115,
+    "val_dynamics_loss": 0.0039426414296031
+  },
+  {
+    "epoch": 112,
+    "train_perception_loss": 0.00016556774789933115,
+    "train_dynamics_loss": 0.0039426414296031,
+    "val_perception_loss": 0.00016447003872599453,
+    "val_dynamics_loss": 0.0038626808673143387
+  },
+  {
+    "epoch": 113,
+    "train_perception_loss": 0.00016447003872599453,
+    "train_dynamics_loss": 0.0038626808673143387,
+    "val_perception_loss": 0.0001634287618799135,
+    "val_dynamics_loss": 0.0037856693379580975
+  },
+  {
+    "epoch": 114,
+    "train_perception_loss": 0.0001634287618799135,
+    "train_dynamics_loss": 0.0037856693379580975,
+    "val_perception_loss": 0.00016240002878475934,
+    "val_dynamics_loss": 0.0037101921625435352
+  },
+  {
+    "epoch": 115,
+    "train_perception_loss": 0.00016240002878475934,
+    "train_dynamics_loss": 0.0037101921625435352,
+    "val_perception_loss": 0.0001613713102415204,
+    "val_dynamics_loss": 0.0036358237266540527
+  },
+  {
+    "epoch": 116,
+    "train_perception_loss": 0.0001613713102415204,
+    "train_dynamics_loss": 0.0036358237266540527,
+    "val_perception_loss": 0.00016038643661886454,
+    "val_dynamics_loss": 0.0035667214542627335
+  },
+  {
+    "epoch": 117,
+    "train_perception_loss": 0.00016038643661886454,
+    "train_dynamics_loss": 0.0035667214542627335,
+    "val_perception_loss": 0.000159407893079333,
+    "val_dynamics_loss": 0.003501824103295803
+  },
+  {
+    "epoch": 118,
+    "train_perception_loss": 0.000159407893079333,
+    "train_dynamics_loss": 0.003501824103295803,
+    "val_perception_loss": 0.0001584607089171186,
+    "val_dynamics_loss": 0.003441638546064496
+  },
+  {
+    "epoch": 119,
+    "train_perception_loss": 0.0001584607089171186,
+    "train_dynamics_loss": 0.003441638546064496,
+    "val_perception_loss": 0.00015753861225675792,
+    "val_dynamics_loss": 0.00338149955496192
+  },
+  {
+    "epoch": 120,
+    "train_perception_loss": 0.00015753861225675792,
+    "train_dynamics_loss": 0.00338149955496192,
+    "val_perception_loss": 0.00015660395729355514,
+    "val_dynamics_loss": 0.0033221635967493057
+  },
+  {
+    "epoch": 121,
+    "train_perception_loss": 0.00015660395729355514,
+    "train_dynamics_loss": 0.0033221635967493057,
+    "val_perception_loss": 0.00015572579286526889,
+    "val_dynamics_loss": 0.0032641992438584566
+  },
+  {
+    "epoch": 122,
+    "train_perception_loss": 0.00015572579286526889,
+    "train_dynamics_loss": 0.0032641992438584566,
+    "val_perception_loss": 0.00015482881281059235,
+    "val_dynamics_loss": 0.0032079287339001894
+  },
+  {
+    "epoch": 123,
+    "train_perception_loss": 0.00015482881281059235,
+    "train_dynamics_loss": 0.0032079287339001894,
+    "val_perception_loss": 0.00015396946400869638,
+    "val_dynamics_loss": 0.003155042417347431
+  },
+  {
+    "epoch": 124,
+    "train_perception_loss": 0.00015396946400869638,
+    "train_dynamics_loss": 0.003155042417347431,
+    "val_perception_loss": 0.00015311640163417906,
+    "val_dynamics_loss": 0.0031037782318890095
+  },
+  {
+    "epoch": 125,
+    "train_perception_loss": 0.00015311640163417906,
+    "train_dynamics_loss": 0.0031037782318890095,
+    "val_perception_loss": 0.00015227589756250381,
+    "val_dynamics_loss": 0.0030547736678272486
+  },
+  {
+    "epoch": 126,
+    "train_perception_loss": 0.00015227589756250381,
+    "train_dynamics_loss": 0.0030547736678272486,
+    "val_perception_loss": 0.00015142284973990172,
+    "val_dynamics_loss": 0.0030062315054237843
+  },
+  {
+    "epoch": 127,
+    "train_perception_loss": 0.00015142284973990172,
+    "train_dynamics_loss": 0.0030062315054237843,
+    "val_perception_loss": 0.00015061997692100704,
+    "val_dynamics_loss": 0.002959523582831025
+  },
+  {
+    "epoch": 128,
+    "train_perception_loss": 0.00015061997692100704,
+    "train_dynamics_loss": 0.002959523582831025,
+    "val_perception_loss": 0.0001498296478530392,
+    "val_dynamics_loss": 0.0029128720052540302
+  },
+  {
+    "epoch": 129,
+    "train_perception_loss": 0.0001498296478530392,
+    "train_dynamics_loss": 0.0029128720052540302,
+    "val_perception_loss": 0.00014902677503414452,
+    "val_dynamics_loss": 0.0028672274202108383
+  },
+  {
+    "epoch": 130,
+    "train_perception_loss": 0.00014902677503414452,
+    "train_dynamics_loss": 0.0028672274202108383,
+    "val_perception_loss": 0.00014826781989540905,
+    "val_dynamics_loss": 0.0028243244159966707
+  },
+  {
+    "epoch": 131,
+    "train_perception_loss": 0.00014826781989540905,
+    "train_dynamics_loss": 0.0028243244159966707,
+    "val_perception_loss": 0.00014750886475667357,
+    "val_dynamics_loss": 0.002782643772661686
+  },
+  {
+    "epoch": 132,
+    "train_perception_loss": 0.00014750886475667357,
+    "train_dynamics_loss": 0.002782643772661686,
+    "val_perception_loss": 0.00014675615238957107,
+    "val_dynamics_loss": 0.0027419240213930607
+  },
+  {
+    "epoch": 133,
+    "train_perception_loss": 0.00014675615238957107,
+    "train_dynamics_loss": 0.0027419240213930607,
+    "val_perception_loss": 0.0001460222847526893,
+    "val_dynamics_loss": 0.0027020552661269903
+  },
+  {
+    "epoch": 134,
+    "train_perception_loss": 0.0001460222847526893,
+    "train_dynamics_loss": 0.0027020552661269903,
+    "val_perception_loss": 0.00014528211613651365,
+    "val_dynamics_loss": 0.0026638873387128115
+  },
+  {
+    "epoch": 135,
+    "train_perception_loss": 0.00014528211613651365,
+    "train_dynamics_loss": 0.0026638873387128115,
+    "val_perception_loss": 0.00014457332144957036,
+    "val_dynamics_loss": 0.0026272013783454895
+  },
+  {
+    "epoch": 136,
+    "train_perception_loss": 0.00014457332144957036,
+    "train_dynamics_loss": 0.0026272013783454895,
+    "val_perception_loss": 0.00014385822578333318,
+    "val_dynamics_loss": 0.0025909177493304014
+  },
+  {
+    "epoch": 137,
+    "train_perception_loss": 0.00014385822578333318,
+    "train_dynamics_loss": 0.0025909177493304014,
+    "val_perception_loss": 0.00014313685824163258,
+    "val_dynamics_loss": 0.002555247861891985
+  },
+  {
+    "epoch": 138,
+    "train_perception_loss": 0.00014313685824163258,
+    "train_dynamics_loss": 0.002555247861891985,
+    "val_perception_loss": 0.00014245942293200642,
+    "val_dynamics_loss": 0.0025199761148542166
+  },
+  {
+    "epoch": 139,
+    "train_perception_loss": 0.00014245942293200642,
+    "train_dynamics_loss": 0.0025199761148542166,
+    "val_perception_loss": 0.00014176314289215952,
+    "val_dynamics_loss": 0.002485979814082384
+  },
+  {
+    "epoch": 140,
+    "train_perception_loss": 0.00014176314289215952,
+    "train_dynamics_loss": 0.002485979814082384,
+    "val_perception_loss": 0.00014107312017586082,
+    "val_dynamics_loss": 0.0024526529014110565
+  },
+  {
+    "epoch": 141,
+    "train_perception_loss": 0.00014107312017586082,
+    "train_dynamics_loss": 0.0024526529014110565,
+    "val_perception_loss": 0.0001404019130859524,
+    "val_dynamics_loss": 0.002419864758849144
+  },
+  {
+    "epoch": 142,
+    "train_perception_loss": 0.0001404019130859524,
+    "train_dynamics_loss": 0.002419864758849144,
+    "val_perception_loss": 0.000139768366352655,
+    "val_dynamics_loss": 0.0023889094591140747
+  },
+  {
+    "epoch": 143,
+    "train_perception_loss": 0.000139768366352655,
+    "train_dynamics_loss": 0.0023889094591140747,
+    "val_perception_loss": 0.00013906581443734467,
+    "val_dynamics_loss": 0.0023581625428050756
+  },
+  {
+    "epoch": 144,
+    "train_perception_loss": 0.00013906581443734467,
+    "train_dynamics_loss": 0.0023581625428050756,
+    "val_perception_loss": 0.00013844478235114366,
+    "val_dynamics_loss": 0.002327650086954236
+  },
+  {
+    "epoch": 145,
+    "train_perception_loss": 0.00013844478235114366,
+    "train_dynamics_loss": 0.002327650086954236,
+    "val_perception_loss": 0.00013777357526123524,
+    "val_dynamics_loss": 0.0022990056313574314
+  },
+  {
+    "epoch": 146,
+    "train_perception_loss": 0.00013777357526123524,
+    "train_dynamics_loss": 0.0022990056313574314,
+    "val_perception_loss": 0.00013714631495531648,
+    "val_dynamics_loss": 0.002270463388413191
+  },
+  {
+    "epoch": 147,
+    "train_perception_loss": 0.00013714631495531648,
+    "train_dynamics_loss": 0.002270463388413191,
+    "val_perception_loss": 0.00013651901099365205,
+    "val_dynamics_loss": 0.002242268528789282
+  },
+  {
+    "epoch": 148,
+    "train_perception_loss": 0.00013651901099365205,
+    "train_dynamics_loss": 0.002242268528789282,
+    "val_perception_loss": 0.00013589172158390284,
+    "val_dynamics_loss": 0.002215017331764102
+  },
+  {
+    "epoch": 149,
+    "train_perception_loss": 0.00013589172158390284,
+    "train_dynamics_loss": 0.002215017331764102,
+    "val_perception_loss": 0.0001352769904769957,
+    "val_dynamics_loss": 0.0021884595043957233
+  },
+  {
+    "epoch": 150,
+    "train_perception_loss": 0.0001352769904769957,
+    "train_dynamics_loss": 0.0021884595043957233,
+    "val_perception_loss": 0.0001346936187474057,
+    "val_dynamics_loss": 0.0021619584877043962
+  },
+  {
+    "epoch": 151,
+    "train_perception_loss": 0.0001346936187474057,
+    "train_dynamics_loss": 0.0021619584877043962,
+    "val_perception_loss": 0.00013409770326688886,
+    "val_dynamics_loss": 0.0021357410587370396
+  },
+  {
+    "epoch": 152,
+    "train_perception_loss": 0.00013409770326688886,
+    "train_dynamics_loss": 0.0021357410587370396,
+    "val_perception_loss": 0.0001335268752882257,
+    "val_dynamics_loss": 0.00211038114503026
+  },
+  {
+    "epoch": 153,
+    "train_perception_loss": 0.0001335268752882257,
+    "train_dynamics_loss": 0.00211038114503026,
+    "val_perception_loss": 0.00013296233373694122,
+    "val_dynamics_loss": 0.002085760235786438
+  },
+  {
+    "epoch": 154,
+    "train_perception_loss": 0.00013296233373694122,
+    "train_dynamics_loss": 0.002085760235786438,
+    "val_perception_loss": 0.00013238523388281465,
+    "val_dynamics_loss": 0.002061820589005947
+  },
+  {
+    "epoch": 155,
+    "train_perception_loss": 0.00013238523388281465,
+    "train_dynamics_loss": 0.002061820589005947,
+    "val_perception_loss": 0.00013182693510316312,
+    "val_dynamics_loss": 0.002037544036284089
+  },
+  {
+    "epoch": 156,
+    "train_perception_loss": 0.00013182693510316312,
+    "train_dynamics_loss": 0.002037544036284089,
+    "val_perception_loss": 0.00013126866542734206,
+    "val_dynamics_loss": 0.0020144381560385227
+  },
+  {
+    "epoch": 157,
+    "train_perception_loss": 0.00013126866542734206,
+    "train_dynamics_loss": 0.0020144381560385227,
+    "val_perception_loss": 0.00013073545414954424,
+    "val_dynamics_loss": 0.0019919148180633783
+  },
+  {
+    "epoch": 158,
+    "train_perception_loss": 0.00013073545414954424,
+    "train_dynamics_loss": 0.0019919148180633783,
+    "val_perception_loss": 0.00013018972822465003,
+    "val_dynamics_loss": 0.0019695607479661703
+  },
+  {
+    "epoch": 159,
+    "train_perception_loss": 0.00013018972822465003,
+    "train_dynamics_loss": 0.0019695607479661703,
+    "val_perception_loss": 0.00012963770132046193,
+    "val_dynamics_loss": 0.0019471365958452225
+  },
+  {
+    "epoch": 160,
+    "train_perception_loss": 0.00012963770132046193,
+    "train_dynamics_loss": 0.0019471365958452225,
+    "val_perception_loss": 0.00012907941709272563,
+    "val_dynamics_loss": 0.0019252389902248979
+  },
+  {
+    "epoch": 161,
+    "train_perception_loss": 0.00012907941709272563,
+    "train_dynamics_loss": 0.0019252389902248979,
+    "val_perception_loss": 0.00012855247769039124,
+    "val_dynamics_loss": 0.0019044755026698112
+  },
+  {
+    "epoch": 162,
+    "train_perception_loss": 0.00012855247769039124,
+    "train_dynamics_loss": 0.0019044755026698112,
+    "val_perception_loss": 0.00012803811114281416,
+    "val_dynamics_loss": 0.0018839299445971847
+  },
+  {
+    "epoch": 163,
+    "train_perception_loss": 0.00012803811114281416,
+    "train_dynamics_loss": 0.0018839299445971847,
+    "val_perception_loss": 0.00012751117174047977,
+    "val_dynamics_loss": 0.0018638743786141276
+  },
+  {
+    "epoch": 164,
+    "train_perception_loss": 0.00012751117174047977,
+    "train_dynamics_loss": 0.0018638743786141276,
+    "val_perception_loss": 0.00012699680519290268,
+    "val_dynamics_loss": 0.001843591802753508
+  },
+  {
+    "epoch": 165,
+    "train_perception_loss": 0.00012699680519290268,
+    "train_dynamics_loss": 0.001843591802753508,
+    "val_perception_loss": 0.00012648868141695857,
+    "val_dynamics_loss": 0.0018234369345009327
+  },
+  {
+    "epoch": 166,
+    "train_perception_loss": 0.00012648868141695857,
+    "train_dynamics_loss": 0.0018234369345009327,
+    "val_perception_loss": 0.00012596802844200283,
+    "val_dynamics_loss": 0.001804388128221035
+  },
+  {
+    "epoch": 167,
+    "train_perception_loss": 0.00012596802844200283,
+    "train_dynamics_loss": 0.001804388128221035,
+    "val_perception_loss": 0.00012546619109343737,
+    "val_dynamics_loss": 0.0017853501485660672
+  },
+  {
+    "epoch": 168,
+    "train_perception_loss": 0.00012546619109343737,
+    "train_dynamics_loss": 0.0017853501485660672,
+    "val_perception_loss": 0.00012493925169110298,
+    "val_dynamics_loss": 0.001766806235536933
+  },
+  {
+    "epoch": 169,
+    "train_perception_loss": 0.00012493925169110298,
+    "train_dynamics_loss": 0.001766806235536933,
+    "val_perception_loss": 0.00012446251639630646,
+    "val_dynamics_loss": 0.0017485750140622258
+  },
+  {
+    "epoch": 170,
+    "train_perception_loss": 0.00012446251639630646,
+    "train_dynamics_loss": 0.0017485750140622258,
+    "val_perception_loss": 0.00012394186342135072,
+    "val_dynamics_loss": 0.0017305215587839484
+  },
+  {
+    "epoch": 171,
+    "train_perception_loss": 0.00012394186342135072,
+    "train_dynamics_loss": 0.0017305215587839484,
+    "val_perception_loss": 0.00012345885625109076,
+    "val_dynamics_loss": 0.0017129904590547085
+  },
+  {
+    "epoch": 172,
+    "train_perception_loss": 0.00012345885625109076,
+    "train_dynamics_loss": 0.0017129904590547085,
+    "val_perception_loss": 0.00012295073247514665,
+    "val_dynamics_loss": 0.0016953387530520558
+  },
+  {
+    "epoch": 173,
+    "train_perception_loss": 0.00012295073247514665,
+    "train_dynamics_loss": 0.0016953387530520558,
+    "val_perception_loss": 0.00012246143887750804,
+    "val_dynamics_loss": 0.0016778814606368542
+  },
+  {
+    "epoch": 174,
+    "train_perception_loss": 0.00012246143887750804,
+    "train_dynamics_loss": 0.0016778814606368542,
+    "val_perception_loss": 0.00012197215983178467,
+    "val_dynamics_loss": 0.0016609120648354292
+  },
+  {
+    "epoch": 175,
+    "train_perception_loss": 0.00012197215983178467,
+    "train_dynamics_loss": 0.0016609120648354292,
+    "val_perception_loss": 0.00012147660163464025,
+    "val_dynamics_loss": 0.0016446658410131931
+  },
+  {
+    "epoch": 176,
+    "train_perception_loss": 0.00012147660163464025,
+    "train_dynamics_loss": 0.0016446658410131931,
+    "val_perception_loss": 0.00012099984451197088,
+    "val_dynamics_loss": 0.001628638245165348
+  },
+  {
+    "epoch": 177,
+    "train_perception_loss": 0.00012099984451197088,
+    "train_dynamics_loss": 0.001628638245165348,
+    "val_perception_loss": 0.00012052310921717435,
+    "val_dynamics_loss": 0.001612614723853767
+  },
+  {
+    "epoch": 178,
+    "train_perception_loss": 0.00012052310921717435,
+    "train_dynamics_loss": 0.001612614723853767,
+    "val_perception_loss": 0.00012003381561953574,
+    "val_dynamics_loss": 0.001596478745341301
+  },
+  {
+    "epoch": 179,
+    "train_perception_loss": 0.00012003381561953574,
+    "train_dynamics_loss": 0.001596478745341301,
+    "val_perception_loss": 0.0001195570730487816,
+    "val_dynamics_loss": 0.001581084681674838
+  },
+  {
+    "epoch": 180,
+    "train_perception_loss": 0.0001195570730487816,
+    "train_dynamics_loss": 0.001581084681674838,
+    "val_perception_loss": 0.00011909914610441774,
+    "val_dynamics_loss": 0.0015658665215596557
+  },
+  {
+    "epoch": 181,
+    "train_perception_loss": 0.00011909914610441774,
+    "train_dynamics_loss": 0.0015658665215596557,
+    "val_perception_loss": 0.00011864748375955969,
+    "val_dynamics_loss": 0.0015505917835980654
+  },
+  {
+    "epoch": 182,
+    "train_perception_loss": 0.00011864748375955969,
+    "train_dynamics_loss": 0.0015505917835980654,
+    "val_perception_loss": 0.00011817073391284794,
+    "val_dynamics_loss": 0.001535582123324275
+  },
+  {
+    "epoch": 183,
+    "train_perception_loss": 0.00011817073391284794,
+    "train_dynamics_loss": 0.001535582123324275,
+    "val_perception_loss": 0.00011771279969252646,
+    "val_dynamics_loss": 0.0015212050639092922
+  },
+  {
+    "epoch": 184,
+    "train_perception_loss": 0.00011771279969252646,
+    "train_dynamics_loss": 0.0015212050639092922,
+    "val_perception_loss": 0.00011722978524630889,
+    "val_dynamics_loss": 0.0015068515203893185
+  },
+  {
+    "epoch": 185,
+    "train_perception_loss": 0.00011722978524630889,
+    "train_dynamics_loss": 0.0015068515203893185,
+    "val_perception_loss": 0.00011681576143018901,
+    "val_dynamics_loss": 0.0014927166048437357
+  },
+  {
+    "epoch": 186,
+    "train_perception_loss": 0.00011681576143018901,
+    "train_dynamics_loss": 0.0014927166048437357,
+    "val_perception_loss": 0.00011635155533440411,
+    "val_dynamics_loss": 0.0014787577092647552
+  },
+  {
+    "epoch": 187,
+    "train_perception_loss": 0.00011635155533440411,
+    "train_dynamics_loss": 0.0014787577092647552,
+    "val_perception_loss": 0.00011592498776735738,
+    "val_dynamics_loss": 0.001464891480281949
+  },
+  {
+    "epoch": 188,
+    "train_perception_loss": 0.00011592498776735738,
+    "train_dynamics_loss": 0.001464891480281949,
+    "val_perception_loss": 0.00011547960457392037,
+    "val_dynamics_loss": 0.0014515003422275186
+  },
+  {
+    "epoch": 189,
+    "train_perception_loss": 0.00011547960457392037,
+    "train_dynamics_loss": 0.0014515003422275186,
+    "val_perception_loss": 0.00011502167035359889,
+    "val_dynamics_loss": 0.001438517589122057
+  },
+  {
+    "epoch": 190,
+    "train_perception_loss": 0.00011502167035359889,
+    "train_dynamics_loss": 0.001438517589122057,
+    "val_perception_loss": 0.00011460136738605797,
+    "val_dynamics_loss": 0.0014253073604777455
+  },
+  {
+    "epoch": 191,
+    "train_perception_loss": 0.00011460136738605797,
+    "train_dynamics_loss": 0.0014253073604777455,
+    "val_perception_loss": 0.00011416852794354782,
+    "val_dynamics_loss": 0.00141220074146986
+  },
+  {
+    "epoch": 192,
+    "train_perception_loss": 0.00011416852794354782,
+    "train_dynamics_loss": 0.00141220074146986,
+    "val_perception_loss": 0.00011372941662557423,
+    "val_dynamics_loss": 0.0013993490720167756
+  },
+  {
+    "epoch": 193,
+    "train_perception_loss": 0.00011372941662557423,
+    "train_dynamics_loss": 0.0013993490720167756,
+    "val_perception_loss": 0.00011332166468491778,
+    "val_dynamics_loss": 0.0013870691182091832
+  },
+  {
+    "epoch": 194,
+    "train_perception_loss": 0.00011332166468491778,
+    "train_dynamics_loss": 0.0013870691182091832,
+    "val_perception_loss": 0.00011287627421552315,
+    "val_dynamics_loss": 0.0013749049976468086
+  },
+  {
+    "epoch": 195,
+    "train_perception_loss": 0.00011287627421552315,
+    "train_dynamics_loss": 0.0013749049976468086,
+    "val_perception_loss": 0.00011247480142628774,
+    "val_dynamics_loss": 0.0013627526350319386
+  },
+  {
+    "epoch": 196,
+    "train_perception_loss": 0.00011247480142628774,
+    "train_dynamics_loss": 0.0013627526350319386,
+    "val_perception_loss": 0.00011207332863705233,
+    "val_dynamics_loss": 0.001350837992504239
+  },
+  {
+    "epoch": 197,
+    "train_perception_loss": 0.00011207332863705233,
+    "train_dynamics_loss": 0.001350837992504239,
+    "val_perception_loss": 0.00011164675379404798,
+    "val_dynamics_loss": 0.0013388032093644142
+  },
+  {
+    "epoch": 198,
+    "train_perception_loss": 0.00011164675379404798,
+    "train_dynamics_loss": 0.0013388032093644142,
+    "val_perception_loss": 0.00011121391435153782,
+    "val_dynamics_loss": 0.0013269777409732342
+  },
+  {
+    "epoch": 199,
+    "train_perception_loss": 0.00011121391435153782,
+    "train_dynamics_loss": 0.0013269777409732342,
+    "val_perception_loss": 0.00011081871343776584,
+    "val_dynamics_loss": 0.0013152789324522018
+  },
+  {
+    "epoch": 200,
+    "train_perception_loss": 0.00011081871343776584,
+    "train_dynamics_loss": 0.0013152789324522018,
+    "val_perception_loss": 0.00011041721882065758,
+    "val_dynamics_loss": 0.00130402238573879
+  },
+  {
+    "epoch": 201,
+    "train_perception_loss": 0.00011041721882065758,
+    "train_dynamics_loss": 0.00130402238573879,
+    "val_perception_loss": 0.00010999066580552608,
+    "val_dynamics_loss": 0.0012931290548294783
+  },
+  {
+    "epoch": 202,
+    "train_perception_loss": 0.00010999066580552608,
+    "train_dynamics_loss": 0.0012931290548294783,
+    "val_perception_loss": 0.00010958290658891201,
+    "val_dynamics_loss": 0.0012821843847632408
+  },
+  {
+    "epoch": 203,
+    "train_perception_loss": 0.00010958290658891201,
+    "train_dynamics_loss": 0.0012821843847632408,
+    "val_perception_loss": 0.00010917514737229794,
+    "val_dynamics_loss": 0.0012713148025795817
+  },
+  {
+    "epoch": 204,
+    "train_perception_loss": 0.00010917514737229794,
+    "train_dynamics_loss": 0.0012713148025795817,
+    "val_perception_loss": 0.00010879876936087385,
+    "val_dynamics_loss": 0.0012607844546437263
+  },
+  {
+    "epoch": 205,
+    "train_perception_loss": 0.00010879876936087385,
+    "train_dynamics_loss": 0.0012607844546437263,
+    "val_perception_loss": 0.00010841611947398633,
+    "val_dynamics_loss": 0.0012500605080276728
+  },
+  {
+    "epoch": 206,
+    "train_perception_loss": 0.00010841611947398633,
+    "train_dynamics_loss": 0.0012500605080276728,
+    "val_perception_loss": 0.00010799581650644541,
+    "val_dynamics_loss": 0.0012393281795084476
+  },
+  {
+    "epoch": 207,
+    "train_perception_loss": 0.00010799581650644541,
+    "train_dynamics_loss": 0.0012393281795084476,
+    "val_perception_loss": 0.00010761941666714847,
+    "val_dynamics_loss": 0.001229459187015891
+  },
+  {
+    "epoch": 208,
+    "train_perception_loss": 0.00010761941666714847,
+    "train_dynamics_loss": 0.001229459187015891,
+    "val_perception_loss": 0.00010722421575337648,
+    "val_dynamics_loss": 0.0012193621369078755
+  },
+  {
+    "epoch": 209,
+    "train_perception_loss": 0.00010722421575337648,
+    "train_dynamics_loss": 0.0012193621369078755,
+    "val_perception_loss": 0.00010684155131457373,
+    "val_dynamics_loss": 0.001209170906804502
+  },
+  {
+    "epoch": 210,
+    "train_perception_loss": 0.00010684155131457373,
+    "train_dynamics_loss": 0.001209170906804502,
+    "val_perception_loss": 0.00010645888687577099,
+    "val_dynamics_loss": 0.0011990586062893271
+  },
+  {
+    "epoch": 211,
+    "train_perception_loss": 0.00010645888687577099,
+    "train_dynamics_loss": 0.0011990586062893271,
+    "val_perception_loss": 0.00010608249431243166,
+    "val_dynamics_loss": 0.001189405214972794
+  },
+  {
+    "epoch": 212,
+    "train_perception_loss": 0.00010608249431243166,
+    "train_dynamics_loss": 0.001189405214972794,
+    "val_perception_loss": 0.00010570610902504995,
+    "val_dynamics_loss": 0.0011799444910138845
+  },
+  {
+    "epoch": 213,
+    "train_perception_loss": 0.00010570610902504995,
+    "train_dynamics_loss": 0.0011799444910138845,
+    "val_perception_loss": 0.0001053171799867414,
+    "val_dynamics_loss": 0.0011703683994710445
+  },
+  {
+    "epoch": 214,
+    "train_perception_loss": 0.0001053171799867414,
+    "train_dynamics_loss": 0.0011703683994710445,
+    "val_perception_loss": 0.00010495961032574996,
+    "val_dynamics_loss": 0.0011609888169914484
+  },
+  {
+    "epoch": 215,
+    "train_perception_loss": 0.00010495961032574996,
+    "train_dynamics_loss": 0.0011609888169914484,
+    "val_perception_loss": 0.00010454557195771486,
+    "val_dynamics_loss": 0.0011519193649291992
+  },
+  {
+    "epoch": 216,
+    "train_perception_loss": 0.00010454557195771486,
+    "train_dynamics_loss": 0.0011519193649291992,
+    "val_perception_loss": 0.00010418799502076581,
+    "val_dynamics_loss": 0.0011425986886024475
+  },
+  {
+    "epoch": 217,
+    "train_perception_loss": 0.00010418799502076581,
+    "train_dynamics_loss": 0.0011425986886024475,
+    "val_perception_loss": 0.00010382414620835334,
+    "val_dynamics_loss": 0.0011335243470966816
+  },
+  {
+    "epoch": 218,
+    "train_perception_loss": 0.00010382414620835334,
+    "train_dynamics_loss": 0.0011335243470966816,
+    "val_perception_loss": 0.00010345404007239267,
+    "val_dynamics_loss": 0.0011246586218476295
+  },
+  {
+    "epoch": 219,
+    "train_perception_loss": 0.00010345404007239267,
+    "train_dynamics_loss": 0.0011246586218476295,
+    "val_perception_loss": 0.00010308390483260155,
+    "val_dynamics_loss": 0.0011159625137224793
+  },
+  {
+    "epoch": 220,
+    "train_perception_loss": 0.00010308390483260155,
+    "train_dynamics_loss": 0.0011159625137224793,
+    "val_perception_loss": 0.0001027388934744522,
+    "val_dynamics_loss": 0.0011071152985095978
+  },
+  {
+    "epoch": 221,
+    "train_perception_loss": 0.0001027388934744522,
+    "train_dynamics_loss": 0.0011071152985095978,
+    "val_perception_loss": 0.00010234367073280737,
+    "val_dynamics_loss": 0.001098501030355692
+  },
+  {
+    "epoch": 222,
+    "train_perception_loss": 0.00010234367073280737,
+    "train_dynamics_loss": 0.001098501030355692,
+    "val_perception_loss": 0.00010200491669820622,
+    "val_dynamics_loss": 0.0010902154026553035
+  },
+  {
+    "epoch": 223,
+    "train_perception_loss": 0.00010200491669820622,
+    "train_dynamics_loss": 0.0010902154026553035,
+    "val_perception_loss": 0.00010165989078814164,
+    "val_dynamics_loss": 0.0010818319860845804
+  },
+  {
+    "epoch": 224,
+    "train_perception_loss": 0.00010165989078814164,
+    "train_dynamics_loss": 0.0010818319860845804,
+    "val_perception_loss": 0.00010130232112715021,
+    "val_dynamics_loss": 0.0010736354161053896
+  },
+  {
+    "epoch": 225,
+    "train_perception_loss": 0.00010130232112715021,
+    "train_dynamics_loss": 0.0010736354161053896,
+    "val_perception_loss": 0.00010093220043927431,
+    "val_dynamics_loss": 0.001065351301804185
+  },
+  {
+    "epoch": 226,
+    "train_perception_loss": 0.00010093220043927431,
+    "train_dynamics_loss": 0.001065351301804185,
+    "val_perception_loss": 0.00010059344640467316,
+    "val_dynamics_loss": 0.0010573244653642178
+  },
+  {
+    "epoch": 227,
+    "train_perception_loss": 0.00010059344640467316,
+    "train_dynamics_loss": 0.0010573244653642178,
+    "val_perception_loss": 0.00010026096424553543,
+    "val_dynamics_loss": 0.0010494237067177892
+  },
+  {
+    "epoch": 228,
+    "train_perception_loss": 0.00010026096424553543,
+    "train_dynamics_loss": 0.0010494237067177892,
+    "val_perception_loss": 9.989711543312296e-05,
+    "val_dynamics_loss": 0.0010415546130388975
+  },
+  {
+    "epoch": 229,
+    "train_perception_loss": 9.989711543312296e-05,
+    "train_dynamics_loss": 0.0010415546130388975,
+    "val_perception_loss": 9.95771843008697e-05,
+    "val_dynamics_loss": 0.001033626263961196
+  },
+  {
+    "epoch": 230,
+    "train_perception_loss": 9.95771843008697e-05,
+    "train_dynamics_loss": 0.001033626263961196,
+    "val_perception_loss": 9.921960736392066e-05,
+    "val_dynamics_loss": 0.0010259990813210607
+  },
+  {
+    "epoch": 231,
+    "train_perception_loss": 9.921960736392066e-05,
+    "train_dynamics_loss": 0.0010259990813210607,
+    "val_perception_loss": 9.886203042697161e-05,
+    "val_dynamics_loss": 0.0010184072889387608
+  },
+  {
+    "epoch": 232,
+    "train_perception_loss": 9.886203042697161e-05,
+    "train_dynamics_loss": 0.0010184072889387608,
+    "val_perception_loss": 9.852954099187627e-05,
+    "val_dynamics_loss": 0.0010108675342053175
+  },
+  {
+    "epoch": 233,
+    "train_perception_loss": 9.852954099187627e-05,
+    "train_dynamics_loss": 0.0010108675342053175,
+    "val_perception_loss": 9.821587445912883e-05,
+    "val_dynamics_loss": 0.0010036012390628457
+  },
+  {
+    "epoch": 234,
+    "train_perception_loss": 9.821587445912883e-05,
+    "train_dynamics_loss": 0.0010036012390628457,
+    "val_perception_loss": 9.790848707780242e-05,
+    "val_dynamics_loss": 0.0009962948970496655
+  },
+  {
+    "epoch": 235,
+    "train_perception_loss": 9.790848707780242e-05,
+    "train_dynamics_loss": 0.0009962948970496655,
+    "val_perception_loss": 9.758854139363393e-05,
+    "val_dynamics_loss": 0.0009889958892017603
+  },
+  {
+    "epoch": 236,
+    "train_perception_loss": 9.758854139363393e-05,
+    "train_dynamics_loss": 0.0009889958892017603,
+    "val_perception_loss": 9.728742588777095e-05,
+    "val_dynamics_loss": 0.000981950550340116
+  },
+  {
+    "epoch": 237,
+    "train_perception_loss": 9.728742588777095e-05,
+    "train_dynamics_loss": 0.000981950550340116,
+    "val_perception_loss": 9.696120832813904e-05,
+    "val_dynamics_loss": 0.0009748663287609816
+  },
+  {
+    "epoch": 238,
+    "train_perception_loss": 9.696120832813904e-05,
+    "train_dynamics_loss": 0.0009748663287609816,
+    "val_perception_loss": 9.660361683927476e-05,
+    "val_dynamics_loss": 0.0009678694186732173
+  },
+  {
+    "epoch": 239,
+    "train_perception_loss": 9.660361683927476e-05,
+    "train_dynamics_loss": 0.0009678694186732173,
+    "val_perception_loss": 9.626486280467361e-05,
+    "val_dynamics_loss": 0.000960884673986584
+  },
+  {
+    "epoch": 240,
+    "train_perception_loss": 9.626486280467361e-05,
+    "train_dynamics_loss": 0.000960884673986584,
+    "val_perception_loss": 9.597627649782225e-05,
+    "val_dynamics_loss": 0.0009541449835523963
+  },
+  {
+    "epoch": 241,
+    "train_perception_loss": 9.597627649782225e-05,
+    "train_dynamics_loss": 0.0009541449835523963,
+    "val_perception_loss": 9.567516826791689e-05,
+    "val_dynamics_loss": 0.0009473816026002169
+  },
+  {
+    "epoch": 242,
+    "train_perception_loss": 9.567516826791689e-05,
+    "train_dynamics_loss": 0.0009473816026002169,
+    "val_perception_loss": 9.534267155686393e-05,
+    "val_dynamics_loss": 0.0009407332399860024
+  },
+  {
+    "epoch": 243,
+    "train_perception_loss": 9.534267155686393e-05,
+    "train_dynamics_loss": 0.0009407332399860024,
+    "val_perception_loss": 9.505410707788542e-05,
+    "val_dynamics_loss": 0.0009341439581476152
+  },
+  {
+    "epoch": 244,
+    "train_perception_loss": 9.505410707788542e-05,
+    "train_dynamics_loss": 0.0009341439581476152,
+    "val_perception_loss": 9.472790407016873e-05,
+    "val_dynamics_loss": 0.000927609798964113
+  },
+  {
+    "epoch": 245,
+    "train_perception_loss": 9.472790407016873e-05,
+    "train_dynamics_loss": 0.000927609798964113,
+    "val_perception_loss": 9.442678128834814e-05,
+    "val_dynamics_loss": 0.0009211556171067059
+  },
+  {
+    "epoch": 246,
+    "train_perception_loss": 9.442678128834814e-05,
+    "train_dynamics_loss": 0.0009211556171067059,
+    "val_perception_loss": 9.411940845893696e-05,
+    "val_dynamics_loss": 0.0009147687815129757
+  },
+  {
+    "epoch": 247,
+    "train_perception_loss": 9.411940845893696e-05,
+    "train_dynamics_loss": 0.0009147687815129757,
+    "val_perception_loss": 9.381828567711636e-05,
+    "val_dynamics_loss": 0.0009084611665457487
+  },
+  {
+    "epoch": 248,
+    "train_perception_loss": 9.381828567711636e-05,
+    "train_dynamics_loss": 0.0009084611665457487,
+    "val_perception_loss": 9.3517177447211e-05,
+    "val_dynamics_loss": 0.0009021689184010029
+  },
+  {
+    "epoch": 249,
+    "train_perception_loss": 9.3517177447211e-05,
+    "train_dynamics_loss": 0.0009021689184010029,
+    "val_perception_loss": 9.321606194134802e-05,
+    "val_dynamics_loss": 0.000896050943993032
+  },
+  {
+    "epoch": 250,
+    "train_perception_loss": 9.321606194134802e-05,
+    "train_dynamics_loss": 0.000896050943993032,
+    "val_perception_loss": 9.294004121329635e-05,
+    "val_dynamics_loss": 0.0008899214444682002
+  }
+]

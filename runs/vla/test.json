@@ -1,0 +1,51 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 10,
+  "device": "cuda",
+  "action_metrics": {
+    "loss": 0.802072506431785,
+    "accuracy": 0.6913099870298314,
+    "action_recall": {
+      "left": 0.37714284658432007,
+      "right": 0.25242719054222107,
+      "forward": 0.9156010150909424,
+      "pickup": 0.7352941036224365,
+      "drop": 0.970588207244873
+    }
+  },
+  "rollout": {
+    "episodes": 102,
+    "successes": 12,
+    "success_rate": 0.11764705882352941,
+    "timeouts": 69,
+    "task_failures": 21,
+    "by_task": {
+      "Go to": {
+        "episodes": 34,
+        "successes": 8,
+        "success_rate": 0.23529411764705882,
+        "timeouts": 26,
+        "task_failures": 0
+      },
+      "Pick up": {
+        "episodes": 34,
+        "successes": 4,
+        "success_rate": 0.11764705882352941,
+        "timeouts": 20,
+        "task_failures": 10
+      },
+      "Move": {
+        "episodes": 34,
+        "successes": 0,
+        "success_rate": 0.0,
+        "timeouts": 23,
+        "task_failures": 11
+      }
+    }
+  },
+  "same_layout_pickup": {
+    "pairs": 34,
+    "both_succeeded": 0,
+    "both_success_rate": 0.0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 250,
+  "device": "cpu",
+  "prediction_metrics": {
+    "observations": 3000,
+    "scene_exact_accuracy": 1.0,
+    "candidate_transitions": 15000,
+    "joint_effect_accuracy": 1.0
+  },
+  "rollout": {
+    "episodes": 408,
+    "successes": 408,
+    "success_rate": 1.0,
+    "timeouts": 0,
+    "task_failures": 0,
+    "by_task": {
+      "Go to": {
+        "episodes": 136,
+        "successes": 136,
+        "success_rate": 1.0,
+        "timeouts": 0,
+        "task_failures": 0
+      },
+      "Pick up": {
+        "episodes": 136,
+        "successes": 136,
+        "success_rate": 1.0,
+        "timeouts": 0,
+        "task_failures": 0
+      },
+      "Move": {
+        "episodes": 136,
+        "successes": 136,
+        "success_rate": 1.0,
+        "timeouts": 0,
+        "task_failures": 0
+      }
+    }
+  },
+  "fallback_decisions": 0,
+  "same_layout_pickup": {
+    "pairs": 136,
+    "both_succeeded": 136,
+    "both_success_rate": 1.0
+  }
+}

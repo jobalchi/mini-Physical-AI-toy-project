@@ -1,0 +1,42 @@
+cd /home/user/mini_physical_ai
+source ~/venvs/venv_PHAI/bin/activate
+
+# Choose a new tag for each run.
+TRANSITIONS=30000
+RUN_TAG=30k-next
+EXPERT_DIR="data/expert-${RUN_TAG}"
+WM_DIR="data/wm-${RUN_TAG}"
+VLA_RUN="runs/vla-${RUN_TAG}"
+WM_RUN="runs/wm-${RUN_TAG}"
+WAM_RUN="runs/wam-${RUN_TAG}"
+
+# Dataset generation
+python -m mini_physical_ai generate-expert \
+  --transitions "$TRANSITIONS" --seed 0 --output-dir "$EXPERT_DIR"
+
+python -m mini_physical_ai generate-wm-data \
+  --expert-dir "$EXPERT_DIR" --output-dir "$WM_DIR"
+
+# VLA training and evaluation
+python -m mini_physical_ai train-vla \
+  --data-dir "$EXPERT_DIR" --output-dir "$VLA_RUN" --device auto
+
+python -m mini_physical_ai evaluate-vla \
+  --checkpoint "$VLA_RUN/best.pt" --data-dir "$EXPERT_DIR" \
+  --split test --output "$VLA_RUN/test.json"
+
+# WM training and evaluation
+python -m mini_physical_ai train-wm \
+  --data-dir "$WM_DIR" --output-dir "$WM_RUN" --device auto
+
+python -m mini_physical_ai evaluate-wm \
+  --checkpoint "$WM_RUN/best.pt" --expert-dir "$EXPERT_DIR" --data-dir "$WM_DIR" \
+  --split test --output "$WM_RUN/test.json"
+
+# WAM training and evaluation
+python -m mini_physical_ai train-wam \
+  --expert-dir "$EXPERT_DIR" --state-dir "$WM_DIR" --output-dir "$WAM_RUN" --device auto
+
+python -m mini_physical_ai evaluate-wam \
+  --checkpoint "$WAM_RUN/best.pt" --expert-dir "$EXPERT_DIR" --state-dir "$WM_DIR" \
+  --split test --output "$WAM_RUN/test.json"

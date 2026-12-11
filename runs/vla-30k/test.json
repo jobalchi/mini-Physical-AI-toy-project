@@ -1,0 +1,51 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 10,
+  "device": "cpu",
+  "action_metrics": {
+    "loss": 0.6657819266319275,
+    "accuracy": 0.7366666666666667,
+    "action_recall": {
+      "left": 0.5043988227844238,
+      "right": 0.4061810076236725,
+      "forward": 0.8771448135375977,
+      "pickup": 0.9852941036224365,
+      "drop": 1.0
+    }
+  },
+  "rollout": {
+    "episodes": 408,
+    "successes": 85,
+    "success_rate": 0.20833333333333334,
+    "timeouts": 130,
+    "task_failures": 193,
+    "by_task": {
+      "Go to": {
+        "episodes": 136,
+        "successes": 41,
+        "success_rate": 0.3014705882352941,
+        "timeouts": 94,
+        "task_failures": 1
+      },
+      "Pick up": {
+        "episodes": 136,
+        "successes": 33,
+        "success_rate": 0.2426470588235294,
+        "timeouts": 10,
+        "task_failures": 93
+      },
+      "Move": {
+        "episodes": 136,
+        "successes": 11,
+        "success_rate": 0.08088235294117647,
+        "timeouts": 26,
+        "task_failures": 99
+      }
+    }
+  },
+  "same_layout_pickup": {
+    "pairs": 136,
+    "both_succeeded": 1,
+    "both_success_rate": 0.007352941176470588
+  }
+}
